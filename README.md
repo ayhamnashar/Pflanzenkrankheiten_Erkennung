@@ -1,0 +1,2 @@
+# Pflanzenkrankheiten_Erkennung
+Automatisierte Erkennung von Pflanzenkrankheiten
